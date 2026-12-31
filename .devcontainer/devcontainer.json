@@ -11,7 +11,11 @@
     "forwardPorts": [6080],
     "portsAttributes": {
         "6080": {
-            "label": "Turtle window"
+            "label": "Turtle window (open this one)"
+        },
+        "5901": {
+            "label": "Do not open",
+            "onAutoForward": "ignore"
         }
     },
     "customizations": {
