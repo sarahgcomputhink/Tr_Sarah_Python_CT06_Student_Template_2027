@@ -4,10 +4,12 @@
     "features": {
         "ghcr.io/devcontainers/features/desktop-lite:1": {
             "password": "noPassword",
+            "noVncVersion": "1.6.0",
             "webPort": "6080",
             "vncPort": "5901"
         }
     },
+    "postCreateCommand": "echo '{\"autoconnect\":\"true\",\"resize\":\"scale\"}' | sudo tee /usr/local/novnc/noVNC-1.6.0/mandatory.json; sudo apt-get update; sudo apt-get install -y python3-tk",
     "forwardPorts": [6080],
     "portsAttributes": {
         "6080": {
